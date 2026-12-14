@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Youcef Braham Chaouche</title>
+<meta name="claude:search" content="Site personnel académique bilingue français/anglais d'un docteur en génie électrique spécialisé en antennes et métamatériaux. On y lit une présentation, ses thèmes de recherche, ses publications, ses diplômes en frise chronologique, ses prix et ses liens Google Scholar, ResearchGate et LinkedIn. Grand bandeau bleu vif illustré d'une antenne sur métasurface qui rayonne, typographie moderne. Équivalent d'une page de profil universitaire ou d'un portfolio de chercheur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0d0f1a);--ink:light-dark(#0e1020,#eef0fb);--mute:light-dark(#545a72,#a7acc4);
+--blue:light-dark(#2340ff,#2a3bd8);--blue2:light-dark(#1626c2,#1a2696);--soft:light-dark(#eef0ff,#161a30);
+--hi:light-dark(#2340ff,#8e9bff);--coral:#ff5a4e;--line:light-dark(#dfe2f0,#262b45)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Sora,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:24px}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+[hidden]{display:none!important}
+
+nav{position:sticky;top:0;z-index:5;background:var(--blue2);color:#fff;padding:0 max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
+nav b{font-family:Sora,sans-serif;font-size:17px;margin-right:auto}
+.links{display:flex;gap:4px;overflow-x:auto}
+.links a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+.links a:hover{background:#ffffff22}
+.lang{display:flex;border:1.5px solid #ffffff66;border-radius:99px;overflow:hidden}
+.lang button{all:unset;cursor:pointer;padding:8px 14px;min-height:28px;font-weight:600;font-size:14px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--blue2)}
+.lang button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+
+.hero{background:var(--blue);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(38px,5.6vw,64px);letter-spacing:-.02em}
+.role{font-size:clamp(18px,2vw,22px);margin:16px 0 6px;font-weight:500}
+.inst{opacity:.85;margin:0 0 20px}
+.bio{max-width:62ch;opacity:.95;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:12px;text-decoration:none;font-weight:600;background:#fff;color:var(--blue2)}
+.btn.o{background:transparent;color:#fff;border:1.5px solid #ffffff88}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.art{aspect-ratio:1/1;width:100%;max-width:540px;justify-self:center}
+.art text{font-family:Sora,sans-serif}
+
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.theme{background:var(--soft);border-radius:18px;padding:24px}
+.theme i{display:block;width:40px;height:40px;border-radius:50%;background:var(--blue);margin-bottom:14px;position:relative}
+.theme i::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:var(--coral);right:-4px;top:-4px}
+.theme h3{font-size:19px;margin-bottom:6px}
+.theme p{margin:0;color:var(--mute)}
+.tools{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools span{font-size:14px;font-weight:500;padding:6px 12px;border-radius:99px;border:1.5px solid var(--line)}
+.tools b{margin-right:6px;font-size:15px}
+
+.pubs{background:var(--soft)}
+.figs{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,72px);margin-bottom:12px}
+.figs div{font-size:15px;color:var(--mute)}
+.figs strong{display:block;font:700 clamp(44px,6vw,68px)/1 Sora,sans-serif;color:var(--hi)}
+.figs .c strong{color:var(--coral)}
+.figs .o strong{color:var(--ink)}
+.f{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.f button{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.f button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.f button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.tag{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--soft)}
+.tag.j{background:var(--coral);color:#fff}
+.yr{display:grid;grid-template-columns:90px minmax(0,1fr);gap:16px;padding-top:24px}
+.yr>span{font:700 30px Sora,sans-serif;color:var(--hi)}
+.pub{background:var(--bg);border-radius:16px;padding:20px 22px;margin-bottom:12px;border:1px solid var(--line)}
+.pub .t{font-weight:600;font-size:17.5px;line-height:1.35;margin:0 0 6px}
+.pub .a{margin:0;color:var(--mute);font-size:15px}
+.pub .a b{color:var(--ink)}
+.pub .v{margin:4px 0 0;font-style:italic;font-size:15px}
+.more{display:inline-flex;align-items:center;min-height:46px;margin-top:20px;padding:0 18px;border-radius:12px;background:var(--blue);color:#fff;font-weight:600;text-decoration:none}
+.talks{margin-top:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.talks div{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.talks h3{font-size:17px;margin-bottom:6px}
+.talks p{margin:0;color:var(--mute);font-size:15px}
+
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.tl{position:relative;display:grid;gap:26px;padding-left:34px}
+.tl::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:3px;background:var(--blue);border-radius:3px}
+.deg{position:relative}
+.deg::before{content:"";position:absolute;left:-31px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:4px solid var(--blue)}
+.deg.now::before{background:var(--coral);border-color:var(--coral)}
+.deg .y{font:700 15px Sora,sans-serif;color:var(--coral)}
+.deg h3{font-size:clamp(19px,2.2vw,23px);margin:4px 0}
+.deg p{margin:0;color:var(--mute)}
+.deg .d{margin-top:4px;color:var(--ink);font-size:15.5px}
+.aw{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.aw li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:baseline;padding:14px 16px;border-radius:14px;background:var(--soft)}
+.aw b{font:700 16px Sora,sans-serif;color:var(--hi)}
+.aside h3{font-size:22px;margin-bottom:16px}
+.aside h3+ul{margin-bottom:32px}
+
+.contact{background:var(--blue2);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.contact p{opacity:.9;max-width:52ch}
+.mail{font:600 clamp(18px,2.2vw,24px) Sora,sans-serif;overflow-wrap:anywhere}
+.pro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.pro a{display:flex;align-items:center;gap:12px;min-height:64px;padding:12px 16px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff30;text-decoration:none;font-weight:600}
+.pro a:hover{background:#ffffff26}
+.pro svg{width:26px;height:26px;flex:none}
+footer{background:var(--blue2);color:#ffffffb0;font-size:14px;padding:20px max(5vw,16px);border-top:1px solid #ffffff22}
+
+@media(max-width:820px){.hero .wrap,.contact .wrap,.cols{grid-template-columns:minmax(0,1fr)}.art{max-width:360px;order:-1}.yr{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(max-width:560px){.links{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation">
+  <div class="wrap">
+    <b>Y. Braham Chaouche</b>
+    <div class="links">
+      <a href="#recherche" data-i="nav1">Recherche</a>
+      <a href="#publications" data-i="nav2">Publications</a>
+      <a href="#diplomes" data-i="nav3">Diplômes</a>
+      <a href="#contact" data-i="nav4">Contact</a>
+    </div>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button id="lang-fr" aria-pressed="true">FR</button>
+      <button id="lang-en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Youcef Braham Chaouche, Ph.&nbsp;D.</h1>
+      <p class="role" data-i="role">Docteur en génie électrique — antennes et métamatériaux</p>
+      <p class="inst" data-i="inst">Laboratoire de recherche Télébec en communications souterraines (LRTCS) · UQAT, Québec</p>
+      <p class="bio" data-i="bio"></p>
+      <div class="btns">
+        <a class="btn" id="l-scholar" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.5 9.6V16c0 1.9 3 3.5 6.5 3.5s6.5-1.6 6.5-3.5v-3.4L12 16l-6.5-3.4z"/></svg>Google Scholar</a>
+        <a class="btn o" id="l-rg" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16.5" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif">RG</text></svg>ResearchGate</a>
+        <a class="btn o" id="l-li" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2.5 9h3v12h-3zM9 9h3v1.7c.6-1 1.9-2 3.8-2 3.4 0 4.2 2.2 4.2 5.1V21h-3v-6.3c0-1.5-.1-3.3-2-3.3s-2.3 1.5-2.3 3.2V21H9z"/></svg>LinkedIn</a>
+      </div>
+    </div>
+
+    <svg class="art" viewBox="0 0 540 540" role="img" aria-label="Illustration : antenne sur métasurface qui rayonne">
+      <defs>
+        <linearGradient id="sub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a55ff"/><stop offset="1" stop-color="#0f1fa8"/></linearGradient>
+        <linearGradient id="cu" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd3b0"/><stop offset="1" stop-color="#e8a26a"/></linearGradient>
+        <linearGradient id="pt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8c80"/><stop offset="1" stop-color="#ff5a4e"/></linearGradient>
+      </defs>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <path d="M330 150 A70 70 0 0 1 390 210" stroke-width="4" opacity=".9"/>
+        <path d="M335 100 A120 120 0 0 1 440 205" stroke-width="4" opacity=".6"/>
+        <path d="M340 50 A170 170 0 0 1 490 200" stroke-width="4" opacity=".35"/>
+      </g>
+      <rect x="62" y="132" width="360" height="360" rx="26" fill="#0a1680" opacity=".45" transform="translate(14 16)"/>
+      <rect x="62" y="132" width="360" height="360" rx="26" fill="url(#sub)"/>
+      <rect x="62" y="132" width="360" height="360" rx="26" fill="none" stroke="#ffffff55" stroke-width="2"/>
+      <g id="cells"></g>
+      <rect x="182" y="252" width="120" height="120" rx="10" fill="#0a1680" opacity=".4" transform="translate(6 8)"/>
+      <rect x="182" y="252" width="120" height="120" rx="10" fill="url(#pt)"/>
+      <rect x="226" y="296" width="32" height="32" rx="4" fill="#ffffff40"/>
+      <rect x="235" y="372" width="14" height="120" fill="url(#cu)"/>
+      <g font-size="16" font-weight="600" fill="#fff">
+        <text x="62" y="118" data-i="a1">Métasurface</text>
+        <text x="350" y="252" data-i="a2">Rayonnement</text>
+        <text x="258" y="528" data-i="a3">Alimentation</text>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section id="recherche" class="band">
+  <div class="wrap">
+    <h2 data-i="h-res">Thèmes de recherche</h2>
+    <div class="themes" id="themes"></div>
+    <div class="tools" id="tools"></div>
+  </div>
+</section>
+
+<section id="publications" class="band pubs">
+  <div class="wrap">
+    <h2 data-i="h-pub">Publications</h2>
+    <div class="figs" id="figs"></div>
+    <div class="f" role="group" aria-label="Filtrer">
+      <button id="f-all" data-f="all" aria-pressed="true" data-i="fall">Toutes</button>
+      <button id="f-j" data-f="j" aria-pressed="false" data-i="fj">Revues</button>
+      <button id="f-c" data-f="c" aria-pressed="false" data-i="fc">Conférences</button>
+      <button id="f-o" data-f="o" aria-pressed="false" data-i="fo">Thèses et chapitres</button>
+    </div>
+    <div id="publist"></div>
+    <a class="more" id="l-scholar3" href="#" target="_blank" rel="noopener" data-i="more">Liste complète sur Google Scholar ↗</a>
+    <div class="talks" id="talks"></div>
+  </div>
+</section>
+
+<section id="diplomes" class="band">
+  <div class="wrap cols">
+    <div>
+      <h2 data-i="h-deg">Diplômes</h2>
+      <div class="tl" id="deglist"></div>
+    </div>
+    <div class="aside">
+      <h2 data-i="h-aw">Prix et bourses</h2>
+      <ul class="aw" id="awards"></ul>
+      <h3 style="margin-top:32px" data-i="h-aff">Affiliations</h3>
+      <ul class="aw" id="aff"></ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band contact">
+  <div class="wrap">
+    <div>
+      <h2>Contact</h2>
+      <p data-i="ctext">Pour une collaboration, une intervention ou une question sur mes travaux, écrivez-moi.</p>
+      <p class="mail"><a id="l-mail" href="#"></a></p>
+    </div>
+    <div class="pro">
+      <a href="#" id="l-scholar2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zm-6.5 9.6V16c0 1.9 3 3.5 6.5 3.5s6.5-1.6 6.5-3.5v-3.4L12 16l-6.5-3.4z"/></svg>Google Scholar</a>
+      <a href="#" id="l-rg2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16.5" font-size="10" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif">RG</text></svg>ResearchGate</a>
+      <a href="#" id="l-li2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2.5 9h3v12h-3zM9 9h3v1.7c.6-1 1.9-2 3.8-2 3.4 0 4.2 2.2 4.2 5.1V21h-3v-6.3c0-1.5-.1-3.3-2-3.3s-2.3 1.5-2.3 3.2V21H9z"/></svg>LinkedIn</a>
+      <a href="#" id="l-orcid" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><text x="12" y="16" font-size="9" font-weight="700" text-anchor="middle" fill="currentColor" font-family="Inter,sans-serif">iD</text></svg>ORCID</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">© <span id="yr"></span> Youcef Braham Chaouche</div></footer>
+
+<script>
+{
+/* ====== VOS INFORMATIONS : modifiez cette partie ====== */
+const LINKS = {
+  scholar: "https://scholar.google.com/citations?user=QklQ3kIAAAAJ&hl=en",
+  rg: "https://www.researchgate.net/profile/Youcef-Braham-Chaouche",
+  li: "https://www.linkedin.com/in/youcef-braham-chaouche",
+  orcid: ""          /* ex. https://orcid.org/0000-0000-0000-0000 (vide = bouton masqué) */
+};
+const EMAIL = "bcyoucef@gmail.com";
+
+const BIO = {
+  fr:"Diplômé en génie électrique (baccalauréat, maîtrise et doctorat), je conçois, fabrique et caractérise des antennes à base de métamatériaux pour les réseaux corporels sans fil (WBAN) et les communications en mines souterraines. Je cumule plus de cinq ans d'enseignement et d'encadrement d'étudiants, et plus de quatre ans d'expérience technique en milieu industriel.",
+  en:"An electrical engineer (bachelor's, master's and PhD), I design, fabricate and characterize metamaterial-based antennas for wireless body area networks (WBAN) and underground mine communications. I bring more than five years of teaching and student supervision, and more than four years of technical experience in industry."
+};
+
+const THEMES = [
+  {fr:["Antennes portables à métamatériaux","Antennes corporelles à polarisation circulaire, réflecteurs AMC et métasurfaces pour les réseaux WBAN."],
+   en:["Wearable metamaterial antennas","Circularly polarized body-worn antennas, AMC reflectors and metasurfaces for WBAN."]},
+  {fr:["Antennes reconfigurables et large bande","Antennes fractales reconfigurables à diodes PIN (0–12 GHz) et antennes large bande pour le WLAN."],
+   en:["Reconfigurable and wideband antennas","PIN-diode reconfigurable fractal antennas (0–12 GHz) and wideband antennas for WLAN."]},
+  {fr:["MIMO et optimisation","Antennes MIMO à résonateur diélectrique et conception électromagnétique guidée par algorithmes génétiques."],
+   en:["MIMO and optimization","Dielectric resonator MIMO antennas and electromagnetic design driven by genetic algorithms."]},
+  {fr:["Communications souterraines et implantables","Liens sans fil pour les mines souterraines (LRTCS) et antennes implantables pour applications médicales (INRS)."],
+   en:["Underground and implantable links","Wireless links for underground mines (LRTCS) and implantable antennas for medical applications (INRS)."]}
+];
+const TOOLS = ["ANSYS HFSS","CST Studio","Keysight ADS","MATLAB","AutoCAD","VNA","Analyseur de spectre","Chambre anéchoïque","PCB","C/C++"];
+
+/* Publications (export Google Scholar). Format : [année, type, titre, auteurs "Nom, Prénom; …" (ME = vous), source]
+   type : j = revue, c = conférence, o = thèse / chapitre / autre */
+const PUBS = [
+  [2026,"o","A Miniaturized Wideband PIFA Antenna for Medical Implant Systems","Abbas, Amina; Bouttout, Farid; Djellid, Asma; ME; Benmabrouk, Ismail; Iqbal, Amjad",""],
+  [2025,"j","A compact 12-port MIMO dielectric lens antenna with wide-angle beam scanning for Ka-band applications","Belazzoug, Massinissa; Messaoudene, Idris; Himeur, Yassine; Hammache, Boualem; Titouni, Salem; Gadhafi, Rida; Zerrougui, Raouf; ME; Atalla, Shadi; Mansoor, Wathiq","IEEE Open Journal of the Communications Society, vol. 6, pp. 1149–1160"],
+  [2025,"j","Single CDR-based MIMO antenna incorporating PDGS and PRS techniques for enhanced mmWave communications","Belazzoug, Massinissa; Messaoudene, Idris; Titouni, Salem; Hammache, Boualem; ME; Aidel, Salih; Denidni, Tayeb A.","IEEE Access, vol. 13, pp. 110986–110998"],
+  [2025,"j","High-gain UWB Fabry–Perot cavity antenna with dual-notched band for high-resolution imaging applications","Merabet, Imen; Rouabah, Khaled; Belazzoug, Massinissa; ME; Denidni, Tayeb A.","Frequenz, vol. 79, no. 9-10, pp. 517–534"],
+  [2025,"c","Compact antenna for biotelemetry applications in MICS band","Abbas, Amina; Bouttout, Farid; Djellid, Asma; ME; Nedil, Mourad","IEEE AP-S/CNC-USNC-URSI 2025, pp. 682–685"],
+  [2025,"c","Low Mutual Coupling for DRA-based Massive MIMO Antenna Arrays by Using Decoupling Cavity","Chennouf, Choumeyssa; Messaoudene, Idris; Belazzoug, Massinissa; ME; Gherbi, Aicha; Hammache, Boualem; Titouni, Salem","3rd International Conference on Electronics, Energy and Measurement (IC2EM 2025)"],
+  [2025,"c","16-Element Inverted T-Slot Massive MIMO Antenna for Future 5G Smartphone Applications","Chennouf, Choumeyssa; Messaoudene, Idris; Belazzoug, Massinissa; ME; Gherbi, Aicha; Hammache, Boualem; Titouni, Salem","2nd International Conference on Advances in Electronics, Control and Communication Systems (ICAECCS 2025)"],
+  [2025,"c","Enhanced Isolation in CDRA Massive MIMO Arrays Using Alternating Slot Orientation Rotation (ASOR)","Chennouf, Choumeyssa; Messaoudene, Idris; Belazzoug, Massinissa; ME; Gherbi, Aicha; Hammache, Boualem; Titouni, Salem","2nd International Conference of Advanced Technology in Electronic and Electrical Engineering (ICATEEE 2025)"],
+  [2024,"c","Elliptical Dielectric Lens-Based Two-Port Antenna for Ka-Band Communications","Belazzoug, Massinissa; ME; Hammache, Boualem; Messaoudene, Idris; Titouni, Salem; Rebbah, Rabia; Zerrougui, Raouf; Nedil, Mourad","IEEE AP-S/INC-USNC-URSI 2024, pp. 1229–1230"],
+  [2024,"c","High Gain Off-Body Antenna for WBAN Applications","ME; Nedil, Mourad; Messaoudene, Idris; Belazzoug, Massinissa; Hammache, Boualem","IEEE AP-S/INC-USNC-URSI 2024, pp. 313–314"],
+  [2023,"o","Conception et optimisation de nouvelles classes d'antennes corporelles à base de méta-matériaux pour les applications sans fil","ME","Thèse de doctorat, Université du Québec en Abitibi-Témiscamingue"],
+  [2023,"c","A Compact High Gain WideBand MIMO Antenna for 5G Applications","Yahiaoui, Mohamed Amine; Guesbaya, Tahar; Hemaizia, Zahra; ME; Nedil, Mourad","IEEE AP-S/USNC-URSI 2023, pp. 1191–1192"],
+  [2023,"c","Broadband CP Wearable Antenna for WBAN Applications","ME; Nedil, Mourad; Denidni, Tayeb A.; Mabrouk, Ismail Ben","IEEE AP-S/USNC-URSI 2023, pp. 1115–1116"],
+  [2022,"j","A wearable circularly polarized antenna backed by AMC reflector for WBAN communications","ME; Nedil, Mourad; Mabrouk, Ismail Ben; Ramahi, Omar M.","IEEE Access, vol. 10, pp. 12838–12852"],
+  [2022,"j","Wearable Metasurface Antenna based on Electrically-small Ring Resonators for WBAN Applications","ME; Nedil, Mourad; Olaimat, Melad; El Badawe, Mohamed; Ramahi, Omar M.","Electronics Letters, vol. 58, no. 1, pp. 4–7"],
+  [2022,"c","A compact CP wearable antenna backed by AMC array for WBAN/WLAN applications","ME; Nedil, Mourad","IEEE AP-S/URSI 2022, pp. 1882–1883"],
+  [2022,"c","Compact Reconfigurable Slot antenna for UWB, Wide band and Narrow band applications","Hammache, Boualem; Messaoudene, Idris; Messai, Abderraouf; ME; Rebbah, Rabia; Denidni, Tayeb Ahmed","International Conference of Advanced Technology in Electronic and Electrical Engineering (ICATEEE 2022)"],
+  [2021,"j","Dispersion curves of a slab waveguide with a nonlinear covering medium and an exponential graded-index thin film (transverse magnetic case)","Taya, Sofyan A.; Hussein, Aya J.; Ramahi, Omar M.; Colak, Ilhami; ME","Journal of the Optical Society of America B, vol. 38, no. 11, pp. 3237–3243"],
+  [2021,"c","Design of a Compact SWB High Gain Antenna Using a Fully PEC Reflector","Belazzoug, Massinissa; Khodja, Khalida; Ksouri, Elhachmi; Rebbah, Rabia; Messaoudene, Idris; ME; Hammache, Boualem; Denidni, Tayeb A.","IEEE MTT-S Microwave Theory and Techniques in Wireless Communications (MTTW 2021), pp. 253–257"],
+  [2021,"c","Effect of Bending on Metasurface Antenna and Microstrip Patch Antenna Array","Olaimat, Melad M.; ME; El Badawe, Mohamed; Nedil, Mourad; Ramahi, Omar M.","IEEE AP-S/URSI 2021, pp. 187–188"],
+  [2021,"c","Gain enhancement of compact AMC-dual-band antenna for WBAN applications","ME; Ouni, Sirine; Nedil, Mourad; Mabrouk, Ismail Ben","IEEE AP-S/URSI 2021, pp. 1761–1762"],
+  [2021,"c","A Compact Low SAR Antenna AMC-Backed for WLAN/WBAN Applications","Ouni, Sirine; ME; Nedil, Mourad; Mabrouk, Ismail Ben","IEEE AP-S/URSI 2021, pp. 1765–1766"],
+  [2021,"c","A Wearable Trapezoidal Antenna with Triple Stop-Band Performance for off-body WBAN Applications","ME; Nedil, Mourad; Hammache, Boualem; Belazzoug, Massinissa","IEEE Asia-Pacific Conference on Applied Electromagnetics (APACE 2021)"],
+  [2020,"c","High gain circularly polarized antenna loaded with dual-band AMC structure for WBAN applications","ME; Nedil, Mourad; Mabrouk, Ismail Ben","IEEE AP-S/URSI 2020, pp. 871–872"],
+  [2020,"c","A dual-band antenna backed by AMC surface using genetic algorithm for 2.4/5.8 GHz underground mining communications","ME; Nedil, Mourad; Mabrouk, Ismail Ben; Belazzoug, Massinissa","IEEE AP-S/URSI 2020, pp. 929–930"],
+  [2020,"c","A Compact E-Shaped Reconfigurable Monopole Antenna for Wireless Communications","Bali, Cherif; Hamaizia, Zohra; ME; Nedil, Mourad","IEEE AP-S/URSI 2020, pp. 505–506"],
+  [2020,"c","4-port MIMO CDR Antenna based with a Defected Ground Structure for 5G mm-wave applications","Belazzoug, Massinissa; Messaoudene, Idris; Aidel, Salih; Hammache, Boualem; ME; Denidni, Tayeb A.","IEEE AP-S/URSI 2020, pp. 1367–1368"],
+  [2020,"c","Optimization of dual-band notched UWB trapezoidal antenna using genetic algorithm approach","ME; Nedil, Mourad; Zeghdoud, Abdelbaki; Mabrouk, Ismail Ben","IEEE AP-S/URSI 2020, pp. 547–548"],
+  [2019,"j","Compact coplanar waveguide-fed reconfigurable fractal antenna for switchable multiband systems","ME; Messaoudene, Idris; Benmabrouk, Ismail; Nedil, Mourad; Bouttout, Farid","IET Microwaves, Antennas & Propagation, vol. 13, no. 1, pp. 1–8"],
+  [2019,"c","A bandwidth reconfigurable multiband fractal antenna for wireless applications","ME; Nedil, Mourad; Messaoudene, Idris","IEEE AP-S/URSI 2019, pp. 917–918"],
+  [2019,"c","Design of compact UWB coplanar waveguide-fed modified sierpinski carpet fractal antenna","Terki, Abdennour Ben; Nedil, Mourad; ME","IEEE AP-S/URSI 2019, pp. 1091–1092"],
+  [2019,"c","Design of modified Sierpinski Gasket fractal antenna for tri-band applications","ME; Nedil, Mourad; Hammache, Boualem; Belazzoug, Massinissa","IEEE AP-S/URSI 2019, pp. 889–890"],
+  [2019,"o","Conception d'antennes planaires reconfigurables pour opération large bande et multi-bande","ME","Faculté des sciences et de la technologie, Université de Bordj Bou Arréridj"],
+  [2018,"j","A frequency reconfigurable U-shaped antenna for dual-band WIMAX/WLAN systems","ME; Bouttout, Farid; Nedil, Mourad; Messaoudene, Idris; Mabrouk, Ismail Ben","Progress In Electromagnetics Research C, vol. 87, pp. 63–71"],
+  [2018,"c","CPW-fed hexagonal modified Sierpinski carpet fractal antenna for UWB applications","ME; Messaoudene, Idris; Nedil, Mourad; Bouttout, Farid","IEEE AP-S/URSI 2018, pp. 1045–1046"],
+  [2017,"c","A compact Ultra WideBand monopole antenna with five rejected-bands","Hammache, Boualem; Messai, Abderaouf; Messaoudene, Idris; Meriche, Mohammed Amin; Belazzoug, Massinissa; ME","Seminar on Detection Systems Architectures and Technologies (DAT 2017)"],
+  [2017,"c","A compact MIMO antenna for WLAN and RADAR applications","Belazzoug, Massinissa; Messaoudene, Idris; Aidel, Salih; ME; Chetouah, Farouk; Hammache, Boualem","Seminar on Detection Systems Architectures and Technologies (DAT 2017)"],
+  [2017,"c","Annular dielectric resonator loaded with strip loop antenna for tri-band applications","Chetouah, Farouk; Bouzit, Nacerdine; Messaoudene, Idris; Aidel, Salih; Belazzoug, Massinissa; ME","IWCMC 2017, pp. 861–865"],
+  [2017,"c","Miniaturized wideband printed rectangular patch antenna for X- and Ku-bands","Chetouah, Farouk; Bouzit, Nacerdine; Messaoudene, Idris; Aidel, Salih; Belazzoug, Massinissa; ME","IWCMC 2017, pp. 845–848"],
+  [2017,"c","A compact CPW-Fed hexagonal antenna with a new fractal shaped slot for UWB communications","ME; Bouttout, Farid; Messaoudene, Idris; Pichon, Lionel; Belazzoug, Massinissa; Chetouah, Farouk","IWCMC 2017, pp. 836–839"],
+  [2017,"c","Miniaturized printed rectangular monopole antenna with a new DGS for WLAN applications","Chetouah, Farouk; Bouzit, Nacerdine; Messaoudene, Idris; Aidel, Salih; Belazzoug, Massinissa; ME","International Symposium on Networks, Computers and Communications (ISNCC 2017)"],
+  [2016,"c","Design of reconfigurable fractal antenna using pin diode switch for wireless applications","ME; Bouttout, Farid; Messaoudene, Idris; Pichon, Lionel; Belazzoug, Massinissa; Chetouah, Farouk","16th Mediterranean Microwave Symposium (MMS 2016)"],
+  [2016,"c","A reconfigurable cylindrical dielectric resonator antenna for WiMAX/WLAN applications","Belazzoug, Massinissa; Aidel, Salih; Messaoudene, Idris; Hammache, Boualem; Chetouah, Farouk; ME","12th International Conference on Innovations in Information Technology (IIT 2016)"],
+  [2016,"o","Speech recognition system based on OLLO French corpus by using MFCCs","ME; Yessaad, Mohamed Elamine; Benmaiza, Islam; Bouttout, Farid","Recent Advances in Electrical Engineering and Control Applications, Springer, pp. 326–331"],
+  [2014,"o","Comparative study between wavelet-based features and MFCCs as front-ends of speech recognition system using OLLO corpus","Bouttout, Farid; Yessaad, Mohamed Elamine; Benmaiza, Islam; ME",""],
+  [2013,"o","Reconnaissance automatique de la parole basée sur l'analyse par ondelettes","ME; Yessaad, Mohamed Elamine; Hacine Gherbi, Abdennour","Mémoire de maîtrise, Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj"]
+].map(([y,type,t,a,v]) => ({y,type,t,a,v}));
+
+const TALKS = [
+  {fr:["Présentations","En personne : MMS 2016 (Abu Dhabi), IEEE AP-S/URSI 2019 (Atlanta) et 2023 (Portland). En ligne : IEEE AP-S/URSI 2020, 2021 et 2022."],
+   en:["Presentations","In person: MMS 2016 (Abu Dhabi), IEEE AP-S/URSI 2019 (Atlanta) and 2023 (Portland). Online: IEEE AP-S/URSI 2020, 2021 and 2022."]},
+  {fr:["Ateliers","Réunions annuelles STARaCom, Université McGill (2019, 2023) ; Journées de la recherche et de la création, UQAT (2019)."],
+   en:["Workshops","STARaCom annual meetings, McGill University (2019, 2023); Research and Creation Days, UQAT (2019)."]}
+];
+
+const DEGREES = [
+  {y:{fr:"Depuis 2026",en:"Since 2026"},now:1,
+   fr:["Microprogramme de 2e cycle en enseignement supérieur","Université de Montréal, Faculté des sciences de l'éducation — en cours","Pédagogie et didactique de l'enseignement collégial (15 crédits)."],
+   en:["Graduate microprogram in higher education teaching","Université de Montréal, Faculty of Education — in progress","Pedagogy and didactics of college teaching (15 credits)."]},
+  {y:{fr:"2023",en:"2023"},
+   fr:["Doctorat (Ph. D.) en génie électrique et informatique","Université du Québec en Abitibi-Témiscamingue (UQAT)","Thèse : conception et optimisation de nouvelles classes d'antennes corporelles à base de métamatériaux pour les applications sans fil. Mention très bien."],
+   en:["PhD in Electrical and Computer Engineering","Université du Québec en Abitibi-Témiscamingue (UQAT)","Thesis: design and optimization of new classes of metamaterial-based body-worn antennas for wireless applications. Highest honours."]},
+  {y:{fr:"2013",en:"2013"},
+   fr:["Maîtrise en informatique industrielle (génie électrique et informatique)","Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj (Algérie)","Mémoire : reconnaissance automatique de la parole par analyse en ondelettes. Mention très bien, major de promotion."],
+   en:["Master's in Industrial Computing (Electrical and Computer Engineering)","Mohamed El Bachir El Ibrahimi University, Bordj Bou Arréridj (Algeria)","Thesis: automatic speech recognition using wavelet analysis. Highest honours, valedictorian."]},
+  {y:{fr:"2011",en:"2011"},
+   fr:["Baccalauréat en sciences et technologies — génie électrique","Université Mohamed El Bachir El Ibrahimi, Bordj Bou Arréridj (Algérie)","Projet : insertion des composants électroniques dans les cartes de circuits imprimés. Mention très bien, major de promotion."],
+   en:["Bachelor's in Science and Technology — Electrical Engineering","Mohamed El Bachir El Ibrahimi University, Bordj Bou Arréridj (Algeria)","Project: insertion of electronic components into printed circuit boards. Highest honours, valedictorian."]}
+];
+
+const AWARDS = [
+  {y:"2021",fr:"Prix FUQAT pour les étudiants internationaux, UQAT",en:"FUQAT Award for International Students, UQAT"},
+  {y:"2020",fr:"Programme de stages internationaux du FRQNT",en:"FRQNT International Internship Program"},
+  {y:"2019",fr:"Bourse de doctorat, Rouyn-Noranda",en:"Doctoral scholarship, Rouyn-Noranda"},
+  {y:"2017",fr:"Bourse de stage doctoral, Algérie",en:"Doctoral internship scholarship, Algeria"},
+  {y:"2013",fr:"Major de promotion à la maîtrise (2013) et au baccalauréat (2011)",en:"Valedictorian, master's (2013) and bachelor's (2011)"}
+];
+const AFF = [
+  {y:"2018",fr:"Membre de l'IEEE",en:"IEEE Member"},
+  {y:"2022",fr:"Membre des IEEE AP-S Young Professionals",en:"IEEE AP-S Young Professionals Member"}
+];
+/* ====== fin de la partie à modifier ====== */
+
+const T = {
+  fr:{nav1:"Recherche",nav2:"Publications",nav3:"Diplômes",nav4:"Contact",role:"Docteur en génie électrique — antennes et métamatériaux",
+      inst:"Laboratoire de recherche Télébec en communications souterraines (LRTCS) · UQAT, Québec",
+      a1:"Métasurface",a2:"Rayonnement",a3:"Alimentation","h-res":"Thèmes de recherche",tools:"Outils",
+      "h-pub":"Publications",fig1:"articles de revues avec comité de lecture",fig2:"communications en conférences internationales",fig3:"thèses, mémoires et chapitres",
+      fall:"Toutes",fj:"Revues",fc:"Conférences",fo:"Thèses et chapitres",tj:"Revue",tc:"Conférence",to:"Thèse / chapitre",
+      more:"Liste complète sur Google Scholar ↗","h-deg":"Diplômes","h-aw":"Prix et bourses","h-aff":"Affiliations",
+      ctext:"Pour une collaboration, une intervention ou une question sur mes travaux, écrivez-moi."},
+  en:{nav1:"Research",nav2:"Publications",nav3:"Education",nav4:"Contact",role:"PhD in Electrical Engineering — antennas and metamaterials",
+      inst:"Télébec Underground Communications Research Laboratory (LRTCS) · UQAT, Québec",
+      a1:"Metasurface",a2:"Radiation",a3:"Feed line","h-res":"Research interests",tools:"Tools",
+      "h-pub":"Publications",fig1:"peer-reviewed journal articles",fig2:"international conference papers",fig3:"theses and book chapters",
+      fall:"All",fj:"Journals",fc:"Conferences",fo:"Theses and chapters",tj:"Journal",tc:"Conference",to:"Thesis / chapter",
+      more:"Full list on Google Scholar ↗","h-deg":"Education","h-aw":"Awards and scholarships","h-aff":"Affiliations",
+      ctext:"For a collaboration, a talk or a question about my work, get in touch."}
+};
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let lang = "fr", filt = "all";
+try { lang = localStorage.getItem("lang") || (navigator.language.startsWith("fr") ? "fr" : "en"); } catch(e) {}
+
+for (const [id,k] of [["l-scholar","scholar"],["l-scholar2","scholar"],["l-scholar3","scholar"],["l-rg","rg"],["l-rg2","rg"],["l-li","li"],["l-li2","li"],["l-orcid","orcid"]]) {
+  const a = document.getElementById(id);
+  if (LINKS[k]) a.href = LINKS[k]; else a.hidden = true;
+}
+const m = document.getElementById("l-mail");
+m.href = "mailto:" + EMAIL; m.textContent = EMAIL;
+document.getElementById("yr").textContent = new Date().getFullYear();
+
+/* metasurface unit cells: split-ring resonators */
+let cells = "";
+for (let r = 0; r < 5; r++) for (let c = 0; c < 5; c++) {
+  if (r > 0 && r < 4 && c > 0 && c < 4) continue;
+  const x = 98 + c * 72, y = 168 + r * 72;
+  cells += `<rect x="${x-22}" y="${y-22}" width="44" height="44" rx="6" fill="none" stroke="url(#cu)" stroke-width="5" stroke-dasharray="150 10"/>` +
+           `<rect x="${x-10}" y="${y-10}" width="20" height="20" rx="3" fill="none" stroke="url(#cu)" stroke-width="4" stroke-dasharray="65 8" stroke-dashoffset="40"/>`;
+}
+document.getElementById("cells").innerHTML = cells;
+
+function render() {
+  const t = T[lang];
+  document.documentElement.lang = lang;
+  for (const el of document.querySelectorAll("[data-i]")) if (t[el.dataset.i]) el.textContent = t[el.dataset.i];
+  document.querySelector(".bio").textContent = BIO[lang];
+  document.getElementById("lang-fr").setAttribute("aria-pressed", lang === "fr");
+  document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en");
+
+  document.getElementById("themes").innerHTML = THEMES.map(th =>
+    `<div class="theme"><i></i><h3>${esc(th[lang][0])}</h3><p>${esc(th[lang][1])}</p></div>`).join("");
+  document.getElementById("tools").innerHTML = `<b>${t.tools}</b>` + TOOLS.map(x =>
+    `<span>${esc(lang === "en" && x === "Analyseur de spectre" ? "Spectrum analyzer" : lang === "en" && x === "Chambre anéchoïque" ? "Anechoic chamber" : x)}</span>`).join("");
+
+  const n = k => PUBS.filter(p => p.type === k).length;
+  document.getElementById("figs").innerHTML =
+    `<div><strong>${n("j")}</strong>${t.fig1}</div><div class="c"><strong>${n("c")}</strong>${t.fig2}</div><div class="o"><strong>${n("o")}</strong>${t.fig3}</div>`;
+  const auth = a => a.split(";").map(s => s.trim()).map(s => {
+    if (s === "ME") return "<b>Y. Braham Chaouche</b>";
+    const [last, first = ""] = s.split(",").map(x => x.trim());
+    const ini = first.split(/[\s-]+/).filter(Boolean).map(w => w.endsWith(".") ? w : w[0] + ".").join(" ");
+    return esc((ini ? ini + " " : "") + last);
+  }).join(", ");
+  const list = PUBS.filter(p => filt === "all" || p.type === filt);
+  const years = [...new Set(list.map(p => p.y))].sort((a,b) => b - a);
+  document.getElementById("publist").innerHTML = years.map(y =>
+    `<div class="yr"><span>${y}</span><div>` + list.filter(p => p.y === y).map(p =>
+      `<article class="pub"><p class="t">${esc(p.t)}</p><p class="a">${auth(p.a)}</p>${p.v ? `<p class="v">${esc(p.v)}</p>` : ""}<span class="tag ${p.type === "j" ? "j" : ""}">${t["t" + p.type]}</span></article>`).join("") +
+    `</div></div>`).join("");
+  document.getElementById("talks").innerHTML = TALKS.map(x =>
+    `<div><h3>${esc(x[lang][0])}</h3><p>${esc(x[lang][1])}</p></div>`).join("");
+
+  document.getElementById("deglist").innerHTML = DEGREES.map(d =>
+    `<div class="deg${d.now ? " now" : ""}"><span class="y">${esc(d.y[lang])}</span><h3>${esc(d[lang][0])}</h3><p>${esc(d[lang][1])}</p><p class="d">${esc(d[lang][2])}</p></div>`).join("");
+  const li = a => a.map(x => `<li><b>${esc(x.y)}</b><span>${esc(x[lang])}</span></li>`).join("");
+  document.getElementById("awards").innerHTML = li(AWARDS);
+  document.getElementById("aff").innerHTML = li(AFF);
+}
+
+for (const b of document.querySelectorAll(".lang button")) b.addEventListener("click", () => {
+  lang = b.id === "lang-fr" ? "fr" : "en";
+  try { localStorage.setItem("lang", lang); } catch(e) {}
+  render();
+});
+for (const b of document.querySelectorAll(".f button")) b.addEventListener("click", () => {
+  filt = b.dataset.f;
+  for (const o of document.querySelectorAll(".f button")) o.setAttribute("aria-pressed", o === b);
+  render();
+});
+render();
+}
+</script>
+</body>
+</html>
